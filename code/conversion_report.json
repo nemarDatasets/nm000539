@@ -1,0 +1,1917 @@
+{
+  "cand_id": "src-literature-182",
+  "converter": "harness/cv6_conv_lit182.py (ieeg-nemar-20261005 campaign, convert_20261014 slice 6)",
+  "license_written": "CC-BY-4.0",
+  "zenodo_license": "cc-by-4.0",
+  "subjects": [
+    {
+      "sub": "01",
+      "runs": [
+        {
+          "run": 1,
+          "block": 1,
+          "portion": 1,
+          "n": 43152,
+          "marks": [
+            617,
+            42577
+          ],
+          "n_cond": 76,
+          "n_events": 3007
+        },
+        {
+          "run": 2,
+          "block": 1,
+          "portion": 2,
+          "n": 58296,
+          "marks": [
+            627,
+            57703
+          ],
+          "n_cond": 76,
+          "n_events": 4210
+        },
+        {
+          "run": 3,
+          "block": 1,
+          "portion": 3,
+          "n": 55056,
+          "marks": [
+            639,
+            54485
+          ],
+          "n_cond": 76,
+          "n_events": 3063
+        },
+        {
+          "run": 4,
+          "block": 1,
+          "portion": 4,
+          "n": 57888,
+          "marks": [
+            629,
+            57287
+          ],
+          "n_cond": 76,
+          "n_events": 4399
+        },
+        {
+          "run": 5,
+          "block": 1,
+          "portion": 5,
+          "n": 58584,
+          "marks": [
+            665,
+            58001
+          ],
+          "n_cond": 76,
+          "n_events": 3826
+        },
+        {
+          "run": 6,
+          "block": 2,
+          "portion": 1,
+          "n": 59088,
+          "marks": [
+            629,
+            58491
+          ],
+          "n_cond": 76,
+          "n_events": 4675
+        },
+        {
+          "run": 7,
+          "block": 2,
+          "portion": 2,
+          "n": 59208,
+          "marks": [
+            649,
+            58633
+          ],
+          "n_cond": 76,
+          "n_events": 4232
+        },
+        {
+          "run": 8,
+          "block": 2,
+          "portion": 3,
+          "n": 60000,
+          "marks": [
+            1,
+            59413
+          ],
+          "n_cond": 76,
+          "n_events": 3941
+        },
+        {
+          "run": 9,
+          "block": 2,
+          "portion": 4,
+          "n": 58488,
+          "marks": [
+            615,
+            57895
+          ],
+          "n_cond": 76,
+          "n_events": 4085
+        },
+        {
+          "run": 10,
+          "block": 3,
+          "portion": 1,
+          "n": 49296,
+          "marks": [
+            627,
+            48727
+          ],
+          "n_cond": 76,
+          "n_events": 3297
+        },
+        {
+          "run": 11,
+          "block": 3,
+          "portion": 2,
+          "n": 58944,
+          "marks": [
+            627,
+            58349
+          ],
+          "n_cond": 76,
+          "n_events": 3998
+        },
+        {
+          "run": 12,
+          "block": 3,
+          "portion": 3,
+          "n": 60000,
+          "marks": [
+            601,
+            59395
+          ],
+          "n_cond": 76,
+          "n_events": 4219
+        },
+        {
+          "run": 13,
+          "block": 3,
+          "portion": 4,
+          "n": 57168,
+          "marks": [
+            1071,
+            56181
+          ],
+          "n_cond": 76,
+          "n_events": 4142
+        },
+        {
+          "run": 14,
+          "block": 3,
+          "portion": 5,
+          "n": 37656,
+          "marks": [
+            877,
+            37043
+          ],
+          "n_cond": 76,
+          "n_events": 2384
+        },
+        {
+          "run": 15,
+          "block": 4,
+          "portion": 1,
+          "n": 60000,
+          "marks": [
+            1,
+            59409
+          ],
+          "n_cond": 76,
+          "n_events": 5065
+        },
+        {
+          "run": 16,
+          "block": 4,
+          "portion": 2,
+          "n": 59376,
+          "marks": [
+            643,
+            58789
+          ],
+          "n_cond": 76,
+          "n_events": 4395
+        },
+        {
+          "run": 17,
+          "block": 4,
+          "portion": 3,
+          "n": 60000,
+          "marks": [
+            233,
+            59419
+          ],
+          "n_cond": 76,
+          "n_events": 4372
+        },
+        {
+          "run": 18,
+          "block": 4,
+          "portion": 4,
+          "n": 44184,
+          "marks": [
+            619,
+            43485
+          ],
+          "n_cond": 76,
+          "n_events": 3609
+        }
+      ],
+      "hours": 1.1070933333333333
+    },
+    {
+      "sub": "02",
+      "runs": [
+        {
+          "run": 1,
+          "block": 1,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            619,
+            57633
+          ],
+          "n_cond": 76,
+          "n_events": 6195
+        },
+        {
+          "run": 2,
+          "block": 1,
+          "portion": 2,
+          "n": 56832,
+          "marks": [
+            621,
+            56263
+          ],
+          "n_cond": 76,
+          "n_events": 6750
+        },
+        {
+          "run": 3,
+          "block": 1,
+          "portion": 3,
+          "n": 57480,
+          "marks": [
+            613,
+            56897
+          ],
+          "n_cond": 76,
+          "n_events": 6636
+        },
+        {
+          "run": 4,
+          "block": 1,
+          "portion": 4,
+          "n": 55896,
+          "marks": [
+            613,
+            55313
+          ],
+          "n_cond": 76,
+          "n_events": 5788
+        },
+        {
+          "run": 5,
+          "block": 1,
+          "portion": 5,
+          "n": 20280,
+          "marks": [
+            619,
+            19701
+          ],
+          "n_cond": 76,
+          "n_events": 2330
+        },
+        {
+          "run": 6,
+          "block": 2,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            619,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 3735
+        },
+        {
+          "run": 7,
+          "block": 2,
+          "portion": 2,
+          "n": 58200,
+          "marks": [
+            605,
+            57613
+          ],
+          "n_cond": 76,
+          "n_events": 3551
+        },
+        {
+          "run": 8,
+          "block": 2,
+          "portion": 3,
+          "n": 58200,
+          "marks": [
+            609,
+            57617
+          ],
+          "n_cond": 76,
+          "n_events": 3480
+        },
+        {
+          "run": 9,
+          "block": 2,
+          "portion": 4,
+          "n": 56640,
+          "marks": [
+            615,
+            56047
+          ],
+          "n_cond": 76,
+          "n_events": 3411
+        },
+        {
+          "run": 10,
+          "block": 3,
+          "portion": 1,
+          "n": 54504,
+          "marks": [
+            615,
+            53921
+          ],
+          "n_cond": 76,
+          "n_events": 4845
+        },
+        {
+          "run": 11,
+          "block": 3,
+          "portion": 2,
+          "n": 54240,
+          "marks": [
+            623,
+            53663
+          ],
+          "n_cond": 76,
+          "n_events": 4703
+        },
+        {
+          "run": 12,
+          "block": 3,
+          "portion": 3,
+          "n": 57528,
+          "marks": [
+            613,
+            56955
+          ],
+          "n_cond": 76,
+          "n_events": 5466
+        },
+        {
+          "run": 13,
+          "block": 3,
+          "portion": 4,
+          "n": 53880,
+          "marks": [
+            613,
+            53309
+          ],
+          "n_cond": 76,
+          "n_events": 4926
+        },
+        {
+          "run": 14,
+          "block": 3,
+          "portion": 5,
+          "n": 25368,
+          "marks": [
+            619,
+            24799
+          ],
+          "n_cond": 76,
+          "n_events": 2206
+        },
+        {
+          "run": 15,
+          "block": 4,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            613,
+            57621
+          ],
+          "n_cond": 76,
+          "n_events": 5534
+        },
+        {
+          "run": 16,
+          "block": 4,
+          "portion": 2,
+          "n": 58224,
+          "marks": [
+            623,
+            57625
+          ],
+          "n_cond": 76,
+          "n_events": 5633
+        },
+        {
+          "run": 17,
+          "block": 4,
+          "portion": 3,
+          "n": 58200,
+          "marks": [
+            615,
+            57621
+          ],
+          "n_cond": 76,
+          "n_events": 5497
+        },
+        {
+          "run": 18,
+          "block": 4,
+          "portion": 4,
+          "n": 58200,
+          "marks": [
+            617,
+            57621
+          ],
+          "n_cond": 76,
+          "n_events": 6158
+        },
+        {
+          "run": 19,
+          "block": 4,
+          "portion": 5,
+          "n": 11904,
+          "marks": [
+            603,
+            11321
+          ],
+          "n_cond": 76,
+          "n_events": 1203
+        },
+        {
+          "run": 20,
+          "block": 5,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            605,
+            57611
+          ],
+          "n_cond": 76,
+          "n_events": 5600
+        },
+        {
+          "run": 21,
+          "block": 5,
+          "portion": 2,
+          "n": 56712,
+          "marks": [
+            607,
+            56141
+          ],
+          "n_cond": 76,
+          "n_events": 5412
+        },
+        {
+          "run": 22,
+          "block": 5,
+          "portion": 3,
+          "n": 58224,
+          "marks": [
+            621,
+            57631
+          ],
+          "n_cond": 76,
+          "n_events": 5466
+        },
+        {
+          "run": 23,
+          "block": 5,
+          "portion": 4,
+          "n": 57288,
+          "marks": [
+            615,
+            56705
+          ],
+          "n_cond": 76,
+          "n_events": 5925
+        },
+        {
+          "run": 24,
+          "block": 6,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            625,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 5968
+        },
+        {
+          "run": 25,
+          "block": 6,
+          "portion": 2,
+          "n": 58200,
+          "marks": [
+            605,
+            57615
+          ],
+          "n_cond": 76,
+          "n_events": 6044
+        },
+        {
+          "run": 26,
+          "block": 6,
+          "portion": 3,
+          "n": 58200,
+          "marks": [
+            607,
+            57615
+          ],
+          "n_cond": 76,
+          "n_events": 5366
+        },
+        {
+          "run": 27,
+          "block": 6,
+          "portion": 4,
+          "n": 58200,
+          "marks": [
+            617,
+            57619
+          ],
+          "n_cond": 76,
+          "n_events": 5732
+        },
+        {
+          "run": 28,
+          "block": 6,
+          "portion": 5,
+          "n": 10344,
+          "marks": [
+            617,
+            9763
+          ],
+          "n_cond": 76,
+          "n_events": 1004
+        }
+      ],
+      "hours": 1.6041599999999998
+    },
+    {
+      "sub": "03",
+      "runs": [
+        {
+          "run": 1,
+          "block": 1,
+          "portion": 1,
+          "n": 57024,
+          "marks": [
+            1247,
+            56507
+          ],
+          "n_cond": 76,
+          "n_events": 5445
+        },
+        {
+          "run": 2,
+          "block": 1,
+          "portion": 2,
+          "n": 54864,
+          "marks": [
+            1251,
+            54355
+          ],
+          "n_cond": 76,
+          "n_events": 4603
+        },
+        {
+          "run": 3,
+          "block": 1,
+          "portion": 3,
+          "n": 53304,
+          "marks": [
+            1249,
+            52799
+          ],
+          "n_cond": 76,
+          "n_events": 4588
+        },
+        {
+          "run": 4,
+          "block": 1,
+          "portion": 4,
+          "n": 58776,
+          "marks": [
+            1253,
+            58257
+          ],
+          "n_cond": 76,
+          "n_events": 5504
+        },
+        {
+          "run": 5,
+          "block": 1,
+          "portion": 5,
+          "n": 21504,
+          "marks": [
+            1243,
+            20987
+          ],
+          "n_cond": 76,
+          "n_events": 1883
+        },
+        {
+          "run": 6,
+          "block": 2,
+          "portion": 1,
+          "n": 58776,
+          "marks": [
+            1245,
+            58259
+          ],
+          "n_cond": 76,
+          "n_events": 5885
+        },
+        {
+          "run": 7,
+          "block": 2,
+          "portion": 2,
+          "n": 58752,
+          "marks": [
+            1241,
+            58255
+          ],
+          "n_cond": 76,
+          "n_events": 5715
+        },
+        {
+          "run": 8,
+          "block": 2,
+          "portion": 3,
+          "n": 58752,
+          "marks": [
+            1247,
+            58251
+          ],
+          "n_cond": 76,
+          "n_events": 5884
+        },
+        {
+          "run": 9,
+          "block": 2,
+          "portion": 4,
+          "n": 56616,
+          "marks": [
+            1247,
+            56099
+          ],
+          "n_cond": 76,
+          "n_events": 5558
+        },
+        {
+          "run": 10,
+          "block": 3,
+          "portion": 1,
+          "n": 60000,
+          "marks": [
+            53757,
+            59226
+          ],
+          "n_cond": 76,
+          "n_events": 515
+        },
+        {
+          "run": 11,
+          "block": 3,
+          "portion": 2,
+          "n": 50328,
+          "marks": [
+            1,
+            49815
+          ],
+          "n_cond": 76,
+          "n_events": 4326
+        },
+        {
+          "run": 12,
+          "block": 3,
+          "portion": 3,
+          "n": 58776,
+          "marks": [
+            1245,
+            58255
+          ],
+          "n_cond": 76,
+          "n_events": 5317
+        },
+        {
+          "run": 13,
+          "block": 3,
+          "portion": 4,
+          "n": 58056,
+          "marks": [
+            1247,
+            57547
+          ],
+          "n_cond": 76,
+          "n_events": 5791
+        },
+        {
+          "run": 14,
+          "block": 3,
+          "portion": 5,
+          "n": 58776,
+          "marks": [
+            1251,
+            58261
+          ],
+          "n_cond": 76,
+          "n_events": 5941
+        },
+        {
+          "run": 15,
+          "block": 4,
+          "portion": 1,
+          "n": 58776,
+          "marks": [
+            1251,
+            58259
+          ],
+          "n_cond": 76,
+          "n_events": 5863
+        },
+        {
+          "run": 16,
+          "block": 4,
+          "portion": 2,
+          "n": 58776,
+          "marks": [
+            1247,
+            58255
+          ],
+          "n_cond": 76,
+          "n_events": 5512
+        },
+        {
+          "run": 17,
+          "block": 4,
+          "portion": 3,
+          "n": 58776,
+          "marks": [
+            1253,
+            58257
+          ],
+          "n_cond": 76,
+          "n_events": 5513
+        },
+        {
+          "run": 18,
+          "block": 4,
+          "portion": 4,
+          "n": 58776,
+          "marks": [
+            1247,
+            58255
+          ],
+          "n_cond": 76,
+          "n_events": 5432
+        },
+        {
+          "run": 19,
+          "block": 4,
+          "portion": 5,
+          "n": 11376,
+          "marks": [
+            1249,
+            10863
+          ],
+          "n_cond": 76,
+          "n_events": 1235
+        },
+        {
+          "run": 20,
+          "block": 5,
+          "portion": 1,
+          "n": 55440,
+          "marks": [
+            1247,
+            54935
+          ],
+          "n_cond": 76,
+          "n_events": 5485
+        },
+        {
+          "run": 21,
+          "block": 5,
+          "portion": 2,
+          "n": 58752,
+          "marks": [
+            1243,
+            58253
+          ],
+          "n_cond": 76,
+          "n_events": 6289
+        },
+        {
+          "run": 22,
+          "block": 5,
+          "portion": 3,
+          "n": 56448,
+          "marks": [
+            1245,
+            55933
+          ],
+          "n_cond": 76,
+          "n_events": 6203
+        },
+        {
+          "run": 23,
+          "block": 5,
+          "portion": 4,
+          "n": 57360,
+          "marks": [
+            1249,
+            56839
+          ],
+          "n_cond": 76,
+          "n_events": 5848
+        },
+        {
+          "run": 24,
+          "block": 6,
+          "portion": 1,
+          "n": 58776,
+          "marks": [
+            1251,
+            58263
+          ],
+          "n_cond": 76,
+          "n_events": 5814
+        },
+        {
+          "run": 25,
+          "block": 6,
+          "portion": 2,
+          "n": 58752,
+          "marks": [
+            1245,
+            58253
+          ],
+          "n_cond": 76,
+          "n_events": 5940
+        },
+        {
+          "run": 26,
+          "block": 6,
+          "portion": 3,
+          "n": 58752,
+          "marks": [
+            1241,
+            58255
+          ],
+          "n_cond": 76,
+          "n_events": 5758
+        },
+        {
+          "run": 27,
+          "block": 6,
+          "portion": 4,
+          "n": 51816,
+          "marks": [
+            1249,
+            51307
+          ],
+          "n_cond": 76,
+          "n_events": 5559
+        },
+        {
+          "run": 28,
+          "block": 7,
+          "portion": 1,
+          "n": 57912,
+          "marks": [
+            1247,
+            57399
+          ],
+          "n_cond": 76,
+          "n_events": 5409
+        },
+        {
+          "run": 29,
+          "block": 7,
+          "portion": 2,
+          "n": 55728,
+          "marks": [
+            1245,
+            55225
+          ],
+          "n_cond": 76,
+          "n_events": 5379
+        },
+        {
+          "run": 30,
+          "block": 7,
+          "portion": 3,
+          "n": 56520,
+          "marks": [
+            1245,
+            56019
+          ],
+          "n_cond": 76,
+          "n_events": 5661
+        },
+        {
+          "run": 31,
+          "block": 7,
+          "portion": 4,
+          "n": 57048,
+          "marks": [
+            1247,
+            56539
+          ],
+          "n_cond": 76,
+          "n_events": 5481
+        },
+        {
+          "run": 32,
+          "block": 8,
+          "portion": 1,
+          "n": 58752,
+          "marks": [
+            1237,
+            58253
+          ],
+          "n_cond": 76,
+          "n_events": 4816
+        },
+        {
+          "run": 33,
+          "block": 8,
+          "portion": 2,
+          "n": 58776,
+          "marks": [
+            1241,
+            58257
+          ],
+          "n_cond": 76,
+          "n_events": 5250
+        },
+        {
+          "run": 34,
+          "block": 8,
+          "portion": 3,
+          "n": 58776,
+          "marks": [
+            1245,
+            58259
+          ],
+          "n_cond": 76,
+          "n_events": 5534
+        },
+        {
+          "run": 35,
+          "block": 8,
+          "portion": 4,
+          "n": 58776,
+          "marks": [
+            1247,
+            58259
+          ],
+          "n_cond": 76,
+          "n_events": 5305
+        },
+        {
+          "run": 36,
+          "block": 8,
+          "portion": 5,
+          "n": 15528,
+          "marks": [
+            1249,
+            14995
+          ],
+          "n_cond": 76,
+          "n_events": 1594
+        }
+      ],
+      "hours": 2.160773333333333
+    },
+    {
+      "sub": "04",
+      "runs": [
+        {
+          "run": 1,
+          "block": 1,
+          "portion": 1,
+          "n": 56232,
+          "marks": [
+            625,
+            55649
+          ],
+          "n_cond": 76,
+          "n_events": 5003
+        },
+        {
+          "run": 2,
+          "block": 1,
+          "portion": 2,
+          "n": 56784,
+          "marks": [
+            623,
+            56199
+          ],
+          "n_cond": 76,
+          "n_events": 5909
+        },
+        {
+          "run": 3,
+          "block": 1,
+          "portion": 3,
+          "n": 57504,
+          "marks": [
+            625,
+            56915
+          ],
+          "n_cond": 76,
+          "n_events": 6155
+        },
+        {
+          "run": 4,
+          "block": 1,
+          "portion": 4,
+          "n": 57552,
+          "marks": [
+            623,
+            56971
+          ],
+          "n_cond": 76,
+          "n_events": 5643
+        },
+        {
+          "run": 5,
+          "block": 2,
+          "portion": 1,
+          "n": 58224,
+          "marks": [
+            625,
+            57631
+          ],
+          "n_cond": 76,
+          "n_events": 5968
+        },
+        {
+          "run": 6,
+          "block": 2,
+          "portion": 2,
+          "n": 58200,
+          "marks": [
+            621,
+            57635
+          ],
+          "n_cond": 76,
+          "n_events": 5776
+        },
+        {
+          "run": 7,
+          "block": 2,
+          "portion": 3,
+          "n": 58200,
+          "marks": [
+            623,
+            57627
+          ],
+          "n_cond": 76,
+          "n_events": 6011
+        },
+        {
+          "run": 8,
+          "block": 2,
+          "portion": 4,
+          "n": 58200,
+          "marks": [
+            619,
+            57631
+          ],
+          "n_cond": 76,
+          "n_events": 5771
+        },
+        {
+          "run": 9,
+          "block": 2,
+          "portion": 5,
+          "n": 8064,
+          "marks": [
+            639,
+            7497
+          ],
+          "n_cond": 76,
+          "n_events": 709
+        },
+        {
+          "run": 10,
+          "block": 3,
+          "portion": 1,
+          "n": 57792,
+          "marks": [
+            625,
+            57225
+          ],
+          "n_cond": 76,
+          "n_events": 5635
+        },
+        {
+          "run": 11,
+          "block": 3,
+          "portion": 2,
+          "n": 56232,
+          "marks": [
+            619,
+            55645
+          ],
+          "n_cond": 76,
+          "n_events": 6066
+        },
+        {
+          "run": 12,
+          "block": 3,
+          "portion": 3,
+          "n": 49368,
+          "marks": [
+            619,
+            48783
+          ],
+          "n_cond": 76,
+          "n_events": 5032
+        },
+        {
+          "run": 13,
+          "block": 3,
+          "portion": 4,
+          "n": 57144,
+          "marks": [
+            621,
+            56573
+          ],
+          "n_cond": 76,
+          "n_events": 5898
+        },
+        {
+          "run": 14,
+          "block": 4,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            623,
+            57633
+          ],
+          "n_cond": 76,
+          "n_events": 6124
+        },
+        {
+          "run": 15,
+          "block": 4,
+          "portion": 2,
+          "n": 58200,
+          "marks": [
+            623,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 5564
+        },
+        {
+          "run": 16,
+          "block": 4,
+          "portion": 3,
+          "n": 58200,
+          "marks": [
+            623,
+            57631
+          ],
+          "n_cond": 76,
+          "n_events": 5768
+        },
+        {
+          "run": 17,
+          "block": 4,
+          "portion": 4,
+          "n": 58200,
+          "marks": [
+            621,
+            57627
+          ],
+          "n_cond": 76,
+          "n_events": 5284
+        },
+        {
+          "run": 18,
+          "block": 4,
+          "portion": 5,
+          "n": 17352,
+          "marks": [
+            623,
+            16765
+          ],
+          "n_cond": 76,
+          "n_events": 1868
+        },
+        {
+          "run": 19,
+          "block": 5,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            635,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 6389
+        },
+        {
+          "run": 20,
+          "block": 5,
+          "portion": 2,
+          "n": 11544,
+          "marks": [
+            623,
+            10961
+          ],
+          "n_cond": 76,
+          "n_events": 1092
+        },
+        {
+          "run": 21,
+          "block": 5,
+          "portion": 3,
+          "n": 56040,
+          "marks": [
+            625,
+            55469
+          ],
+          "n_cond": 76,
+          "n_events": 5719
+        },
+        {
+          "run": 22,
+          "block": 5,
+          "portion": 4,
+          "n": 55392,
+          "marks": [
+            617,
+            54809
+          ],
+          "n_cond": 76,
+          "n_events": 5670
+        },
+        {
+          "run": 23,
+          "block": 5,
+          "portion": 5,
+          "n": 55008,
+          "marks": [
+            625,
+            54431
+          ],
+          "n_cond": 76,
+          "n_events": 5140
+        },
+        {
+          "run": 24,
+          "block": 6,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            625,
+            57627
+          ],
+          "n_cond": 76,
+          "n_events": 3326
+        },
+        {
+          "run": 25,
+          "block": 6,
+          "portion": 2,
+          "n": 58200,
+          "marks": [
+            623,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 3219
+        },
+        {
+          "run": 26,
+          "block": 6,
+          "portion": 3,
+          "n": 58200,
+          "marks": [
+            619,
+            57623
+          ],
+          "n_cond": 76,
+          "n_events": 3043
+        },
+        {
+          "run": 27,
+          "block": 6,
+          "portion": 4,
+          "n": 58200,
+          "marks": [
+            623,
+            57625
+          ],
+          "n_cond": 76,
+          "n_events": 3445
+        },
+        {
+          "run": 28,
+          "block": 6,
+          "portion": 5,
+          "n": 10584,
+          "marks": [
+            621,
+            10007
+          ],
+          "n_cond": 76,
+          "n_events": 634
+        },
+        {
+          "run": 29,
+          "block": 7,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            623,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 4812
+        },
+        {
+          "run": 30,
+          "block": 7,
+          "portion": 2,
+          "n": 53448,
+          "marks": [
+            625,
+            52865
+          ],
+          "n_cond": 76,
+          "n_events": 5181
+        },
+        {
+          "run": 31,
+          "block": 7,
+          "portion": 3,
+          "n": 56784,
+          "marks": [
+            623,
+            56193
+          ],
+          "n_cond": 76,
+          "n_events": 5573
+        },
+        {
+          "run": 32,
+          "block": 7,
+          "portion": 4,
+          "n": 56592,
+          "marks": [
+            623,
+            56009
+          ],
+          "n_cond": 76,
+          "n_events": 5365
+        },
+        {
+          "run": 33,
+          "block": 8,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            625,
+            57625
+          ],
+          "n_cond": 76,
+          "n_events": 5273
+        },
+        {
+          "run": 34,
+          "block": 8,
+          "portion": 2,
+          "n": 58224,
+          "marks": [
+            623,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 5095
+        },
+        {
+          "run": 35,
+          "block": 8,
+          "portion": 3,
+          "n": 58176,
+          "marks": [
+            605,
+            57605
+          ],
+          "n_cond": 76,
+          "n_events": 4934
+        },
+        {
+          "run": 36,
+          "block": 8,
+          "portion": 4,
+          "n": 58200,
+          "marks": [
+            639,
+            57627
+          ],
+          "n_cond": 76,
+          "n_events": 4909
+        }
+      ],
+      "hours": 2.0856
+    },
+    {
+      "sub": "05",
+      "runs": [
+        {
+          "run": 1,
+          "block": 1,
+          "portion": 1,
+          "n": 56736,
+          "marks": [
+            621,
+            56147
+          ],
+          "n_cond": 76,
+          "n_events": 4412
+        },
+        {
+          "run": 2,
+          "block": 1,
+          "portion": 2,
+          "n": 3576,
+          "marks": [
+            621,
+            3005
+          ],
+          "n_cond": 76,
+          "n_events": 408
+        },
+        {
+          "run": 3,
+          "block": 1,
+          "portion": 3,
+          "n": 53520,
+          "marks": [
+            625,
+            52953
+          ],
+          "n_cond": 76,
+          "n_events": 4809
+        },
+        {
+          "run": 4,
+          "block": 1,
+          "portion": 4,
+          "n": 56688,
+          "marks": [
+            621,
+            56099
+          ],
+          "n_cond": 76,
+          "n_events": 5241
+        },
+        {
+          "run": 5,
+          "block": 1,
+          "portion": 5,
+          "n": 57480,
+          "marks": [
+            625,
+            56911
+          ],
+          "n_cond": 76,
+          "n_events": 4957
+        },
+        {
+          "run": 6,
+          "block": 1,
+          "portion": 6,
+          "n": 26376,
+          "marks": [
+            623,
+            25807
+          ],
+          "n_cond": 76,
+          "n_events": 2480
+        },
+        {
+          "run": 7,
+          "block": 2,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            623,
+            57631
+          ],
+          "n_cond": 76,
+          "n_events": 6249
+        },
+        {
+          "run": 8,
+          "block": 2,
+          "portion": 2,
+          "n": 58200,
+          "marks": [
+            623,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 5992
+        },
+        {
+          "run": 9,
+          "block": 2,
+          "portion": 3,
+          "n": 58224,
+          "marks": [
+            617,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 5556
+        },
+        {
+          "run": 10,
+          "block": 2,
+          "portion": 4,
+          "n": 58200,
+          "marks": [
+            623,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 5762
+        },
+        {
+          "run": 11,
+          "block": 2,
+          "portion": 5,
+          "n": 14832,
+          "marks": [
+            623,
+            14265
+          ],
+          "n_cond": 76,
+          "n_events": 1479
+        },
+        {
+          "run": 12,
+          "block": 3,
+          "portion": 1,
+          "n": 58224,
+          "marks": [
+            625,
+            57635
+          ],
+          "n_cond": 76,
+          "n_events": 5244
+        },
+        {
+          "run": 13,
+          "block": 3,
+          "portion": 2,
+          "n": 57504,
+          "marks": [
+            645,
+            56917
+          ],
+          "n_cond": 76,
+          "n_events": 5068
+        },
+        {
+          "run": 14,
+          "block": 3,
+          "portion": 3,
+          "n": 57144,
+          "marks": [
+            621,
+            56575
+          ],
+          "n_cond": 76,
+          "n_events": 5434
+        },
+        {
+          "run": 15,
+          "block": 3,
+          "portion": 4,
+          "n": 57480,
+          "marks": [
+            621,
+            56893
+          ],
+          "n_cond": 76,
+          "n_events": 4770
+        },
+        {
+          "run": 16,
+          "block": 4,
+          "portion": 1,
+          "n": 58224,
+          "marks": [
+            623,
+            57631
+          ],
+          "n_cond": 76,
+          "n_events": 6097
+        },
+        {
+          "run": 17,
+          "block": 4,
+          "portion": 2,
+          "n": 58200,
+          "marks": [
+            623,
+            57631
+          ],
+          "n_cond": 76,
+          "n_events": 6283
+        },
+        {
+          "run": 18,
+          "block": 4,
+          "portion": 3,
+          "n": 58224,
+          "marks": [
+            621,
+            57629
+          ],
+          "n_cond": 76,
+          "n_events": 5744
+        },
+        {
+          "run": 19,
+          "block": 4,
+          "portion": 4,
+          "n": 58200,
+          "marks": [
+            621,
+            57627
+          ],
+          "n_cond": 76,
+          "n_events": 5766
+        },
+        {
+          "run": 20,
+          "block": 4,
+          "portion": 5,
+          "n": 12864,
+          "marks": [
+            621,
+            12275
+          ],
+          "n_cond": 76,
+          "n_events": 1450
+        },
+        {
+          "run": 21,
+          "block": 5,
+          "portion": 1,
+          "n": 54600,
+          "marks": [
+            627,
+            54013
+          ],
+          "n_cond": 76,
+          "n_events": 5103
+        },
+        {
+          "run": 22,
+          "block": 5,
+          "portion": 2,
+          "n": 56424,
+          "marks": [
+            629,
+            55849
+          ],
+          "n_cond": 76,
+          "n_events": 4950
+        },
+        {
+          "run": 23,
+          "block": 5,
+          "portion": 3,
+          "n": 55680,
+          "marks": [
+            815,
+            54645
+          ],
+          "n_cond": 76,
+          "n_events": 5131
+        },
+        {
+          "run": 24,
+          "block": 5,
+          "portion": 4,
+          "n": 57288,
+          "marks": [
+            889,
+            56239
+          ],
+          "n_cond": 76,
+          "n_events": 4935
+        },
+        {
+          "run": 25,
+          "block": 6,
+          "portion": 1,
+          "n": 58248,
+          "marks": [
+            891,
+            57203
+          ],
+          "n_cond": 76,
+          "n_events": 5613
+        },
+        {
+          "run": 26,
+          "block": 6,
+          "portion": 2,
+          "n": 58176,
+          "marks": [
+            889,
+            57151
+          ],
+          "n_cond": 76,
+          "n_events": 5656
+        },
+        {
+          "run": 27,
+          "block": 6,
+          "portion": 3,
+          "n": 58200,
+          "marks": [
+            887,
+            57171
+          ],
+          "n_cond": 76,
+          "n_events": 5868
+        },
+        {
+          "run": 28,
+          "block": 6,
+          "portion": 4,
+          "n": 58200,
+          "marks": [
+            889,
+            57173
+          ],
+          "n_cond": 76,
+          "n_events": 5606
+        },
+        {
+          "run": 29,
+          "block": 6,
+          "portion": 5,
+          "n": 28080,
+          "marks": [
+            889,
+            27049
+          ],
+          "n_cond": 76,
+          "n_events": 2908
+        },
+        {
+          "run": 30,
+          "block": 7,
+          "portion": 1,
+          "n": 57480,
+          "marks": [
+            889,
+            56443
+          ],
+          "n_cond": 76,
+          "n_events": 5215
+        },
+        {
+          "run": 31,
+          "block": 7,
+          "portion": 2,
+          "n": 54552,
+          "marks": [
+            891,
+            53507
+          ],
+          "n_cond": 76,
+          "n_events": 4842
+        },
+        {
+          "run": 32,
+          "block": 7,
+          "portion": 3,
+          "n": 55512,
+          "marks": [
+            889,
+            54463
+          ],
+          "n_cond": 76,
+          "n_events": 4177
+        },
+        {
+          "run": 33,
+          "block": 7,
+          "portion": 4,
+          "n": 56424,
+          "marks": [
+            891,
+            55381
+          ],
+          "n_cond": 76,
+          "n_events": 4078
+        },
+        {
+          "run": 34,
+          "block": 8,
+          "portion": 1,
+          "n": 58200,
+          "marks": [
+            891,
+            57171
+          ],
+          "n_cond": 76,
+          "n_events": 5361
+        },
+        {
+          "run": 35,
+          "block": 8,
+          "portion": 2,
+          "n": 58224,
+          "marks": [
+            889,
+            57177
+          ],
+          "n_cond": 76,
+          "n_events": 5383
+        },
+        {
+          "run": 36,
+          "block": 8,
+          "portion": 3,
+          "n": 58200,
+          "marks": [
+            889,
+            57175
+          ],
+          "n_cond": 76,
+          "n_events": 5183
+        },
+        {
+          "run": 37,
+          "block": 8,
+          "portion": 4,
+          "n": 58200,
+          "marks": [
+            887,
+            57173
+          ],
+          "n_cond": 76,
+          "n_events": 4992
+        },
+        {
+          "run": 38,
+          "block": 8,
+          "portion": 5,
+          "n": 35544,
+          "marks": [
+            889,
+            34509
+          ],
+          "n_cond": 76,
+          "n_events": 3554
+        }
+      ],
+      "hours": 2.1725866666666667
+    }
+  ],
+  "roundtrip": {
+    "scale": 1.0,
+    "max_abs_diff_counts": 0.0,
+    "shape_ok": true
+  },
+  "hours": 9.130213333333334,
+  "n_subjects": 5
+}

@@ -1,0 +1,78 @@
+{
+  "SamplingFrequency": 250.0,
+  "StartTime": 3.56,
+  "Columns": [
+    "x_position",
+    "y_position",
+    "pupil_x",
+    "pupil_y",
+    "movement_direction",
+    "movement_speed",
+    "task_phase",
+    "trial_number",
+    "current_target_location",
+    "spacebar_keypress",
+    "time_since_target_search_start",
+    "detour_percent",
+    "next_wall_sign",
+    "distance_to_next_wall_sign",
+    "bad_signal_ch1",
+    "bad_signal_ch2",
+    "bad_signal_ch3",
+    "bad_signal_ch4"
+  ],
+  "x_position": {
+    "Description": "release variable for each LFP sample between the task marks (x_position)"
+  },
+  "y_position": {
+    "Description": "release variable for each LFP sample between the task marks (y_position)"
+  },
+  "pupil_x": {
+    "Description": "release variable for each LFP sample between the task marks (pupil_x)"
+  },
+  "pupil_y": {
+    "Description": "release variable for each LFP sample between the task marks (pupil_y)"
+  },
+  "movement_direction": {
+    "Description": "release variable for each LFP sample between the task marks (movement_direction)"
+  },
+  "movement_speed": {
+    "Description": "release variable for each LFP sample between the task marks (movement_speed)"
+  },
+  "task_phase": {
+    "Description": "release variable for each LFP sample between the task marks (task_phase)"
+  },
+  "trial_number": {
+    "Description": "release variable for each LFP sample between the task marks (trial_number)"
+  },
+  "current_target_location": {
+    "Description": "release variable for each LFP sample between the task marks (current_target_location)"
+  },
+  "spacebar_keypress": {
+    "Description": "release variable for each LFP sample between the task marks (spacebar_keypress)"
+  },
+  "time_since_target_search_start": {
+    "Description": "release variable for each LFP sample between the task marks (time_since_target_search_start)"
+  },
+  "detour_percent": {
+    "Description": "release variable for each LFP sample between the task marks (detour_percent)"
+  },
+  "next_wall_sign": {
+    "Description": "release variable for each LFP sample between the task marks (next_wall_sign)"
+  },
+  "distance_to_next_wall_sign": {
+    "Description": "release variable for each LFP sample between the task marks (distance_to_next_wall_sign)"
+  },
+  "bad_signal_ch1": {
+    "Description": "release variable for each LFP sample between the task marks (bad_signal_ch1)"
+  },
+  "bad_signal_ch2": {
+    "Description": "release variable for each LFP sample between the task marks (bad_signal_ch2)"
+  },
+  "bad_signal_ch3": {
+    "Description": "release variable for each LFP sample between the task marks (bad_signal_ch3)"
+  },
+  "bad_signal_ch4": {
+    "Description": "release variable for each LFP sample between the task marks (bad_signal_ch4)"
+  }
+}

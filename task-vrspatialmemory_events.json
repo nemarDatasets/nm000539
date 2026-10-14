@@ -1,0 +1,8 @@
+{
+  "trial_type": {
+    "Description": "task_phase_<n>: segment where the release's taskPhase variable equals n (1-3; meaning defined in the article, not in the release); any other value: a contiguous segment where the release condition mask of that name is 1"
+  },
+  "trial_number": {
+    "Description": "release trialNr at the segment start"
+  }
+}

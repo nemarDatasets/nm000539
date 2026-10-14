@@ -1,0 +1,8 @@
+{
+  "task_block": {
+    "Description": "index k of data.taskBlock(k) in the release"
+  },
+  "lfp_portion": {
+    "Description": "index m of taskBlock(k).LFP_portion(m)"
+  }
+}

@@ -1,0 +1,5 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+ch1	SEEG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	intracranial channel as released (unlabelled; the release calls the signal LFP; units and electrode type not stated)
+ch2	SEEG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	intracranial channel as released (unlabelled; the release calls the signal LFP; units and electrode type not stated)
+ch3	SEEG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	intracranial channel as released (unlabelled; the release calls the signal LFP; units and electrode type not stated)
+ch4	SEEG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	intracranial channel as released (unlabelled; the release calls the signal LFP; units and electrode type not stated)

@@ -1,0 +1,32 @@
+{
+  "Name": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Zubair, Humza"
+  ],
+  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.18487389 (Zubair, Humza) and the associated article.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.18487389"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/18487389",
+      "DOI": "doi:10.5281/zenodo.18487389"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "cv6_conv_lit182.py",
+      "Description": "rawSignal int16 per LFP portion -> BrainVision INT_16; behavioural/eye/mask variables -> physio TSV; events at task-phase changes. Code in code/."
+    }
+  ],
+  "Keywords": [
+    "iEEG",
+    "eye movements",
+    "theta",
+    "spatial memory",
+    "virtual reality"
+  ]
+}
