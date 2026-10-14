@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Zubair, Humza": {
+      "orcid": "0000-0001-9197-3665",
+      "affiliations": [
+        {
+          "name": "University of California, Los Angeles",
+          "identifier": "https://ror.org/046rm7j60",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18487389",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000539",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000539",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "763 MB (473 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".gz",
+    ".json",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracranial (SEEG) recordings from five participants performing a virtual-reality spatial memory task with concurrent eye tracking. The dataset accompanies a study linking eye movements to memory-related theta activity in the human brain. It includes four-channel LFP at 250 Hz, behavioural and eye-tracking variables, and task-phase and condition events.",
+  "methods_description": "Four-channel LFP was recorded at 250 Hz as int16 values during a virtual-reality spatial memory task. Task blocks were split into LFP portions, each stored as a run. Per-sample behavioural, eye (pupil x/y) and mask variables are provided in physio TSV files, and events mark task-phase segments and condition masks.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "eye movements"
+    },
+    {
+      "term": "Theta Rhythm",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
+    },
+    {
+      "term": "spatial memory"
+    },
+    {
+      "term": "virtual reality"
+    }
+  ],
+  "source_hash": "5d8c34a5fb0bfd7b341836c1cd90be54e4fab2ba418dd50f3d7a1aa74d106374"
+}
