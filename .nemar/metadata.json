@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Zubair-2026-eye-10.1371/journal.pbio.3003695",
+  "description": "Intracranial recordings from five participants performing a virtual-reality spatial memory task with simultaneous eye tracking. The dataset accompanies a study linking eye movements to memory-related theta activity in the human brain. It includes 4-channel LFP at 250 Hz, behavioural and pupil variables, and task-phase and condition events.",
+  "methods_description": "Four-channel intracranial LFP was recorded at 250 Hz (int16 values) during a virtual-reality spatial memory task with eye tracking. Task blocks were split into LFP portions, each stored as a run. Per-sample behavioural variables (virtual position, movement direction and speed, task phase, trial, target, pupil position) and bad-signal masks are provided in physio TSV files, with events marking task-phase segments and condition masks.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Zubair, Humza": {
       "orcid": "0000-0001-9197-3665",
@@ -13,6 +18,25 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "eye movements"
+    },
+    {
+      "term": "Theta Rhythm",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
+    },
+    {
+      "term": "spatial memory"
+    },
+    {
+      "term": "virtual reality"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.18487389",
@@ -30,14 +54,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "763 MB (473 files)"
   ],
@@ -49,28 +70,8 @@
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Intracranial (SEEG) recordings from five participants performing a virtual-reality spatial memory task with concurrent eye tracking. The dataset accompanies a study linking eye movements to memory-related theta activity in the human brain. It includes four-channel LFP at 250 Hz, behavioural and eye-tracking variables, and task-phase and condition events.",
-  "methods_description": "Four-channel LFP was recorded at 250 Hz as int16 values during a virtual-reality spatial memory task. Task blocks were split into LFP portions, each stored as a run. Per-sample behavioural, eye (pupil x/y) and mask variables are provided in physio TSV files, and events mark task-phase segments and condition masks.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "eye movements"
-    },
-    {
-      "term": "Theta Rhythm",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
-    },
-    {
-      "term": "spatial memory"
-    },
-    {
-      "term": "virtual reality"
-    }
-  ],
-  "source_hash": "5d8c34a5fb0bfd7b341836c1cd90be54e4fab2ba418dd50f3d7a1aa74d106374"
+  "source_hash": "d4929701870ce5bed9ac52ff21049729fb0f2688807bbf837fb0ab6e2daa1cb9"
 }
