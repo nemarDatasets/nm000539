@@ -1,12 +1,12 @@
 {
   "TaskName": "vrspatialmemory",
   "SamplingFrequency": 250.0,
-  "PowerLineFrequency": "n/a",
+  "PowerLineFrequency": 60,
   "SoftwareFilters": "n/a",
-  "iEEGReference": "n/a (not stated in the release)",
+  "iEEGReference": "bipolar: each channel is the difference between two contacts of one implanted RNS depth lead (article)",
   "RecordingDuration": 226.368,
   "RecordingType": "continuous",
-  "Manufacturer": "n/a",
+  "Manufacturer": "NeuroPace",
   "ECOGChannelCount": 0,
   "SEEGChannelCount": 4,
   "DBSChannelCount": 0,
@@ -16,10 +16,11 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "TaskDescription": "Virtual-reality spatial navigation/memory task with eye tracking (release variables: target search, wall signs, task phases 1-3); see the associated article.",
+  "TaskDescription": "Real-world ambulatory spatial navigation in a rectangular room (about 5.9 x 5.2 m) with 20 wall-mounted colour-number signs and three or four invisible circular target locations (0.7 m diameter). Trials alternate between visually-cued navigation (walk to a named wall sign) and memory-cued navigation (walk to a previously learned hidden target; an auditory tone marks arrival). Head position was tracked with an OptiTrack motion-capture system (22 wall cameras, 120 Hz) and gaze with a Pupil Core mobile eye tracker (about 200 Hz); task control by a custom Unity application. No virtual reality was used. (Zubair et al. 2026, PLoS Biol, doi:10.1371/journal.pbio.3003695; Stangl et al. 2021.)",
   "Instructions": "n/a",
-  "InstitutionName": "n/a",
+  "InstitutionName": "University of California, Los Angeles",
   "HardwareFilters": "n/a",
   "ElectricalStimulation": false,
-  "iEEGPlacementScheme": "n/a (channels unlabelled in the release)"
+  "iEEGPlacementScheme": "two RNS depth leads in the medial temporal lobe (4 contacts each, 3.5 or 10 mm spacing), up to four bipolar channels; MTL channels used by the authors for this participant: ch1, ch2, ch3, ch4 (release code F2A_2B_PlotCode.m); contact-pair localisation per lead in the article's S2 Table",
+  "ManufacturersModelName": "RNS System (responsive neurostimulator, used for recording only; real-time near-field telemetry via a backpack-mounted Wand)"
 }

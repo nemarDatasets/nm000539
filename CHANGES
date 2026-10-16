@@ -1,0 +1,8 @@
+1.0.1 2026-10-16
+  - Task described correctly as real-world ambulatory navigation (OptiTrack motion capture, Pupil Core eye tracking, NeuroPace RNS System), not virtual reality: README, Keywords, TaskDescription, physio column descriptions (task label vrspatialmemory kept for stable file names; the dataset Name still says virtual-reality: name changes are on hold).
+  - participants.tsv: age and sex from the article's S2 Table (participant k = sub-0k, checked against S1 Table trial counts).
+  - ieeg.json: Manufacturer NeuroPace RNS System, PowerLineFrequency 60, bipolar iEEGReference, placement scheme; channels.tsv: bipolar reference and MTL / non-MTL site per channel from the release code.
+  - dataset_description.json: Version 1.0.1, article citation in HowToAcknowledge and ReferencesAndLinks, EthicsApprovals, Funding.
+
+1.0.0 2026-10-14
+  - Initial BIDS conversion uploaded to NEMAR.

@@ -22,22 +22,22 @@
     "bad_signal_ch4"
   ],
   "x_position": {
-    "Description": "release variable for each LFP sample between the task marks (x_position)"
+    "Description": "participant head position in the room, x (m; OptiTrack rigid body, release xPositionPerLFPtimepoint; room is about 5.9 x 5.2 m, centred on 0)"
   },
   "y_position": {
-    "Description": "release variable for each LFP sample between the task marks (y_position)"
+    "Description": "participant head position in the room, y (m; OptiTrack rigid body, release yPositionPerLFPtimepoint)"
   },
   "pupil_x": {
-    "Description": "release variable for each LFP sample between the task marks (pupil_x)"
+    "Description": "gaze position x from the Pupil Core mobile eye tracker, resampled by the authors to the iEEG samples (release pupilXperLFPtimepoint; normalised frame)"
   },
   "pupil_y": {
-    "Description": "release variable for each LFP sample between the task marks (pupil_y)"
+    "Description": "gaze position y from the Pupil Core mobile eye tracker (release pupilYperLFPtimepoint; normalised frame)"
   },
   "movement_direction": {
-    "Description": "release variable for each LFP sample between the task marks (movement_direction)"
+    "Description": "walking direction from motion capture (release movDirPerLFPtimepoint)"
   },
   "movement_speed": {
-    "Description": "release variable for each LFP sample between the task marks (movement_speed)"
+    "Description": "walking speed from motion capture (release movSpeedPerLFPtimepoint)"
   },
   "task_phase": {
     "Description": "release variable for each LFP sample between the task marks (task_phase)"

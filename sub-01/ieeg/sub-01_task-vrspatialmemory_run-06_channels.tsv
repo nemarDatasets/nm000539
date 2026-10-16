@@ -1,5 +1,5 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
-ch1	SEEG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	intracranial channel as released (unlabelled; the release calls the signal LFP; units and electrode type not stated)
-ch2	SEEG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	intracranial channel as released (unlabelled; the release calls the signal LFP; units and electrode type not stated)
-ch3	SEEG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	intracranial channel as released (unlabelled; the release calls the signal LFP; units and electrode type not stated)
-ch4	SEEG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	intracranial channel as released (unlabelled; the release calls the signal LFP; units and electrode type not stated)
+ch1	SEEG	n/a	n/a	n/a	250.0	bipolar	n/a	good	n/a	RNS bipolar channel (two contacts of one depth lead); integer ADC values as released, units not stated; medial temporal lobe recording site used in the authors' analyses (release code F2A_2B_PlotCode.m)
+ch2	SEEG	n/a	n/a	n/a	250.0	bipolar	n/a	good	n/a	RNS bipolar channel (two contacts of one depth lead); integer ADC values as released, units not stated; medial temporal lobe recording site used in the authors' analyses (release code F2A_2B_PlotCode.m)
+ch3	SEEG	n/a	n/a	n/a	250.0	bipolar	n/a	good	n/a	RNS bipolar channel (two contacts of one depth lead); integer ADC values as released, units not stated; medial temporal lobe recording site used in the authors' analyses (release code F2A_2B_PlotCode.m)
+ch4	SEEG	n/a	n/a	n/a	250.0	bipolar	n/a	good	n/a	RNS bipolar channel (two contacts of one depth lead); integer ADC values as released, units not stated; not a medial temporal lobe site (excluded from the authors' analyses, release code F2A_2B_PlotCode.m)

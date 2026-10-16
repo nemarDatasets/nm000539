@@ -1,17 +1,44 @@
 # Dataset for "Eye Movements Reveal Memory-Related Theta Activity in the Human Brain" (Zenodo 18487389)
 
-Intracranial recordings from 5 participants during a virtual-reality spatial memory task with eye tracking,
-released on Zenodo by Zubair, Humza (doi:10.5281/zenodo.18487389, CC BY 4.0). The record's README only says that the MATLAB files
-and code reproduce the figures; this README describes what the files contain.
+Mobile intracranial recordings from 5 participants with an implanted RNS System (NeuroPace) while they walked freely through a
+real room (about 5.9 x 5.2 m) during a spatial navigation and memory task, with OptiTrack motion capture of head position and
+Pupil Core mobile eye tracking. Released on Zenodo by Zubair, Humza (doi:10.5281/zenodo.18487389, CC BY 4.0) for Zubair HN, Stangl M, Topalovic U, Inman C, Seeber M, Hiller S, Rao VR, Halpern CH, Eliashiv D, Fried I, Suthana N (2026). Eye movements reflect memory-related theta activity in the human brain. PLoS Biol 24(3): e3003695. doi:10.1371/journal.pbio.3003695.
+The record's README only says that the MATLAB files and code reproduce the figures; this README describes what the files contain.
+
+**Correction (1.0.1, 2026-10-16):** version 1.0.0 described this as a virtual-reality task. It is real-world ambulatory navigation
+(the article: participants "freely walked around the room"; task control by a Unity application, no VR display). The task label
+`vrspatialmemory` in the file names is kept unchanged so that file paths stay stable; read it as "spatial memory".
+
+## Task (article)
+Twenty wall-mounted colour-number signs and three (participant 1: four) invisible circular targets (0.7 m). Trials alternate between
+visually-cued navigation (walk to a named sign) and memory-cued navigation (walk to a learned hidden target; a tone marks arrival).
+2-4 blocks of about 15 min per participant. Head position: OptiTrack (22 infrared wall cameras, 120 Hz, MOTIVE 2.2.0). Gaze: Pupil Core
+headset (about 200 Hz, Pupil Capture/Player 1.11); saccades/fixations classified with Cluster Fix (release masks `eyeMovSaccades`,
+`eyeMovFixations`). iEEG: RNS System, two MTL depth leads with 4 contacts each, up to four bipolar channels at 250 Hz, streamed by
+near-field telemetry from a backpack-mounted Wand.
+
+## Participants (article S2 Table)
+| sub | age | sex | MTL channels used by the authors (release code) | S2 Table localisation, lead 1 / lead 2 (contact pairs) |
+|---|---|---|---|---|
+| sub-01 | 49 | F | ch1, ch2, ch3 | Sub/Sub, HPP/PWM / HPP/PRC |
+| sub-02 | 52 | F | ch1-ch4 | Sub/Sub, HPP/PRC / HPP/HPP, HPP/HPP |
+| sub-03 | 34 | M | ch1, ch3 | ERC/PRC / Sub/PRC |
+| sub-04 | 33 | M | ch1-ch4 | HPP/Sub, Sub/Sub / HPP/Sub, Sub/Sub |
+| sub-05 | 31 | M | ch1, ch3, ch4 | HPP/HPP, HPP/Sub / Sub/PWM |
+
+Article participant k is release `data_preprocessed_subj<k>.mat` = `sub-0k`: the release's trial counts per subject (36, 125, 156, 147,
+151) equal the article's S1 Table. The S2 Table lists MTL channels per lead but not which release channel (ch1-ch4) is which lead
+(for sub-05 the authors' MTL channels are ch1, ch3, ch4, so the lead order cannot be assumed); localisations are therefore given
+here and not in channels.tsv. HPP hippocampus, Sub subiculum, ERC entorhinal, PRC perirhinal cortex, PWM parahippocampal white matter.
 
 ## Content (9.13 h)
 - Per participant, the release's task blocks are split into "LFP portions"; each portion is one run here (`run-NN`;
   block and portion indices in `sub-XX_scans.tsv`). 4 channels, 250 Hz, stored as the release's int16 values
-  (`rawSignal`; range -512..511). The release gives no channel labels, units, electrode type or locations: channels are
-  `ch1`-`ch4`, typed SEEG as intracranial channels, units `n/a`.
+  (`rawSignal`; range -512..511, the RNS 10-bit ADC values). The release gives no channel labels, units or coordinates: channels are
+  `ch1`-`ch4` (bipolar RNS depth-lead channels, typed SEEG), units `n/a`; which channels are MTL sites is in channels.tsv.
 - `*_recording-behav_physio.tsv.gz`: for every LFP sample between the task marks (`StartTime` gives the offset in the
-  run), the release's per-sample variables (virtual x/y position, movement direction/speed, task phase, trial, target,
-  space-bar, pupil x/y, wall-sign distances) and the per-channel `badSignalBetweenMarks` masks.
+  run), the release's per-sample variables (room x/y head position in metres from motion capture, movement direction/speed, task
+  phase, trial, target, space-bar, gaze x/y from the eye tracker, wall-sign distances) and the per-channel `badSignalBetweenMarks` masks.
 - events.tsv: starts of task-phase segments (`task_phase_<n>`) with trial number, plus every contiguous segment of each of
   the release's 76 named condition masks (`trial_type` = condition name, e.g. `isMovement`, with its duration).
 - `sourcedata/`: the release MAT files (content unchanged; MAT text-header save date set to day 01) and the Zenodo record

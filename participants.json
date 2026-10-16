@@ -1,8 +1,13 @@
 {
   "age": {
-    "Description": "not in the release"
+    "Description": "Age in years, from S2 Table of Zubair et al. 2026 (PLoS Biol, doi:10.1371/journal.pbio.3003695); article participant k = release subj<k> = sub-0k (trial counts per subject in the release equal the article's S1 Table: 36, 125, 156, 147, 151)",
+    "Units": "year"
   },
   "sex": {
-    "Description": "not in the release"
+    "Description": "Gender as reported in S2 Table of the article (Female/Male)",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
   }
 }
