@@ -46,3 +46,7 @@ here and not in channels.tsv. HPP hippocampus, Sub subiculum, ERC entorhinal, PR
 
 ## Provenance
 Converted by the ieeg-nemar-20261005 campaign (convert_20261014, slice 6) with `code/cv6_conv_lit182.py`.
+
+## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
+
+Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. The values are RNS 10-bit ADC values (-512..511), not µV; measured robust SD 15-49 counts.
