@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task (Zubair-2026-eye-10.1371/journal.pbio.3003695)",
-  "description": "Intracranial EEG recordings from five participants performing a virtual-reality spatial memory task with concurrent eye tracking. The dataset supports analysis of how eye movements relate to memory-related theta activity in the human brain. It includes four-channel LFP data sampled at 250 Hz, per-sample behavioural and eye-tracking variables, and task-phase and condition events.",
-  "methods_description": "Four-channel intracranial LFP was recorded at 250 Hz and stored as int16 values while participants performed a virtual-reality spatial memory task with eye tracking. Task blocks were split into LFP portions, each converted to a BrainVision run. Per-sample behavioural variables (virtual position, movement direction and speed, task phase, trial, pupil position) and bad-signal masks were stored in physio TSV files. Events mark task-phase segments and condition-mask segments.",
+  "description": "Mobile intracranial EEG recordings from five participants with an implanted NeuroPace RNS System who walked freely through a real room (about 5.9 x 5.2 m) during a spatial navigation and memory task (real-world ambulatory navigation, not virtual reality). The dataset is synchronized with OptiTrack motion capture of head position and Pupil Core mobile eye tracking. It supports investigation of the relationship between eye movements (saccades and fixations) and memory-related theta activity in the medial temporal lobe.",
+  "methods_description": "Participants alternated between visually cued and memory-cued navigation to wall-mounted signs and hidden targets in 2-4 blocks of about 15 min. Head position was tracked with OptiTrack (22 cameras, 120 Hz) and gaze with Pupil Core (about 200 Hz), with saccades and fixations classified using Cluster Fix. iEEG was recorded from two MTL depth leads (up to four bipolar channels at 250 Hz) of the RNS System and streamed by near-field telemetry to a backpack-mounted Wand.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,12 +38,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D065852"
     },
     {
-      "term": "Virtual Reality",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000076142"
+      "term": "responsive neurostimulation"
     },
     {
-      "term": "eye tracking"
+      "term": "mobile eye tracking"
+    },
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "real-world navigation"
+    },
+    {
+      "term": "medial temporal lobe"
     }
   ],
   "related_identifiers": [
@@ -87,5 +94,33 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "03ad802186887527fd867424dd7440fcd0dfcd326bb2b2f5df152d19c32ebee1"
+  "funding_references": [
+    {
+      "funder_name": "McKnight Foundation"
+    },
+    {
+      "funder_name": "W. M. Keck Foundation"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "U01NS103802"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "U01NS117838"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "K99NS126715"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "T32GM008042"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "F30MH138086"
+    }
+  ],
+  "source_hash": "05bb7b067e7e501e2151b9a7ec224235d33f699b9e51da21c0c937761958ff8b"
 }
