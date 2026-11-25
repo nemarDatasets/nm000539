@@ -1,3 +1,7 @@
+1.0.3 2026-11-25
+  - Added verified EthicsApprovals from primary paper (https://doi.org/10.1371/journal.pbio.3003695) to dataset_description.json and README Ethics section.
+  - Removed trailing citation slug from dataset_description.json Name (now 'Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task') and bumped Version to 1.0.3.
+
 1.0.2 2026-10-30
   - Ethics: EthicsApprovals and a README Ethics section quoting the article's ethics statement (fixall-A). Data files unchanged.
 

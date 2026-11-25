@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task (Zubair-2026-eye-10.1371/journal.pbio.3003695)",
+  "title": "Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task",
   "description": "Mobile intracranial EEG recordings from five participants with an implanted responsive neurostimulation (RNS) system, collected while they walked freely in a real room (no virtual-reality display) during a spatial navigation and memory task. The dataset combines bipolar medial temporal lobe depth recordings with OptiTrack motion capture of head position and Pupil Core mobile eye tracking. It supports analysis of how eye movements relate to memory-related theta activity in the human brain.",
   "methods_description": "Participants walked in a room of about 5.9 x 5.2 m with twenty wall-mounted signs and three or four hidden circular targets. Trials alternated between visually cued and memory-cued navigation. Head position was tracked with OptiTrack at 120 Hz and gaze with Pupil Core at about 200 Hz. Saccades and fixations were classified with Cluster Fix. iEEG was recorded with the NeuroPace RNS System from two MTL depth leads, giving up to four bipolar channels at 250 Hz, streamed by telemetry from a backpack-mounted Wand.",
   "license": "CC-BY-4.0",

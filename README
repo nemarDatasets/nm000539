@@ -58,3 +58,7 @@ From the article (Methods, Participants): Zubair HN, Stangl M, Topalovic U, Inma
 > All participants volunteered for the study and provided written informed consent in accordance with a protocol approved by the UCLA Medical Institutional Review Board (IRB #17-001452), and this study was conducted in accordance with the ethical principles for medical research involving human subjects as outlined in the Declaration of Helsinki.
 
 `EthicsApprovals` in dataset_description.json gives the board and protocol number as printed there.
+
+## Ethics
+
+Approved by the UCLA Medical Institutional Review Board (IRB #17-001452); all participants provided written informed consent in accordance with the Declaration of Helsinki. Quoted verbatim from Zubair et al. (2026), *PLOS Biology* (https://doi.org/10.1371/journal.pbio.3003695, Methods): "All participants volunteered for the study and provided written informed consent in accordance with a protocol approved by the UCLA Medical Institutional Review Board (IRB #17-001452), and this study was conducted in accordance with the ethical principles for medical research involving human subjects as outlined in the Declaration of Helsinki."

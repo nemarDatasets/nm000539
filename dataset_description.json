@@ -1,8 +1,8 @@
 {
-  "Name": "Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task (Zubair-2026-eye-10.1371/journal.pbio.3003695)",
+  "Name": "Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "License": "CC-BY-4.0",
   "Authors": [
     "Zubair, Humza"
@@ -35,7 +35,7 @@
     "motion capture"
   ],
   "EthicsApprovals": [
-    "UCLA Medical Institutional Review Board (IRB #17-001452)"
+    "UCLA Medical Institutional Review Board (IRB #17-001452); written informed consent; Declaration of Helsinki. Quoted from Zubair et al. (2026), PLOS Biology, doi:10.1371/journal.pbio.3003695, Methods: \"All participants volunteered for the study and provided written informed consent in accordance with a protocol approved by the UCLA Medical Institutional Review Board (IRB #17-001452), and this study was conducted in accordance with the ethical principles for medical research involving human subjects as outlined in the Declaration of Helsinki.\""
   ],
   "Funding": [
     "McKnight Foundation",
