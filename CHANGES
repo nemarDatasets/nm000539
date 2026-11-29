@@ -1,3 +1,8 @@
+1.0.4 2026-11-29
+  - Name set to the title of Zenodo record 10.5281/zenodo.18487389 exactly as Zenodo gives it, "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"" (was "Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task"). The README title already gave this title.
+  - Version in dataset_description.json set to 1.0.4.
+  - No data file changed.
+
 1.0.3 2026-11-25
   - Added verified EthicsApprovals from primary paper (https://doi.org/10.1371/journal.pbio.3003695) to dataset_description.json and README Ethics section.
   - Removed trailing citation slug from dataset_description.json Name (now 'Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task') and bumped Version to 1.0.3.

@@ -1,8 +1,8 @@
 {
-  "Name": "Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task",
+  "Name": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "License": "CC-BY-4.0",
   "Authors": [
     "Zubair, Humza"
