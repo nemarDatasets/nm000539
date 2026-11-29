@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task",
-  "description": "Mobile intracranial EEG recordings from five participants with an implanted responsive neurostimulation (RNS) system who walked freely around a real room during a spatial navigation and memory task. The recordings are paired with OptiTrack motion capture of head position and Pupil Core mobile eye tracking. The dataset supports investigation of the relationship between eye movements (saccades and fixations) and memory-related theta activity in the human medial temporal lobe.",
-  "methods_description": "Participants walked in a room of about 5.9 x 5.2 m and alternated between visually cued navigation to wall-mounted signs and memory-cued navigation to hidden targets, in 2-4 blocks of about 15 min. Head position was captured with OptiTrack (22 infrared cameras, 120 Hz). Gaze was recorded with a Pupil Core headset (about 200 Hz), and saccades and fixations were classified with Cluster Fix. iEEG was recorded with the RNS System from two medial temporal lobe depth leads, using up to four bipolar channels at 250 Hz streamed by telemetry from a backpack-mounted Wand.",
+  "title": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"",
+  "description": "Mobile intracranial EEG recordings from five participants with an implanted responsive neurostimulation (RNS) System, collected while they walked freely in a real room during a spatial navigation and memory task. The dataset includes OptiTrack motion capture of head position and Pupil Core mobile eye tracking, enabling analysis of how eye movements relate to memory-related theta activity in the medial temporal lobe. Data are converted to BIDS from a Zenodo release accompanying the PLOS Biology article.",
+  "methods_description": "Participants walked in a room (about 5.9 x 5.2 m) with 20 wall-mounted signs and 3-4 invisible circular targets, alternating between visually cued and memory-cued navigation over 2-4 blocks of about 15 min. Head position was tracked with OptiTrack (22 infrared cameras, 120 Hz) and gaze with a Pupil Core headset (about 200 Hz); saccades and fixations were classified with Cluster Fix. iEEG was recorded with the RNS System from two MTL depth leads (up to four bipolar channels, 250 Hz) streamed by near-field telemetry to a backpack-mounted Wand.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,10 +34,10 @@
       "term": "spatial memory"
     },
     {
-      "term": "responsive neurostimulation"
+      "term": "real-world navigation"
     },
     {
-      "term": "mobile iEEG"
+      "term": "responsive neurostimulation"
     },
     {
       "term": "motion capture"
@@ -113,5 +113,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ee2e32f3c5e684035efccc06a466d52aaa829b127e89172045fcff188481cdef"
+  "source_hash": "f78ba2062c8261ef44d42ded5bff8fbb154599fc01a591217ac3e3baa741a45d"
 }
