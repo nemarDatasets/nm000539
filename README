@@ -62,3 +62,16 @@ From the article (Methods, Participants): Zubair HN, Stangl M, Topalovic U, Inma
 ## Ethics
 
 Approved by the UCLA Medical Institutional Review Board (IRB #17-001452); all participants provided written informed consent in accordance with the Declaration of Helsinki. Quoted verbatim from Zubair et al. (2026), *PLOS Biology* (https://doi.org/10.1371/journal.pbio.3003695, Methods): "All participants volunteered for the study and provided written informed consent in accordance with a protocol approved by the UCLA Medical Institutional Review Board (IRB #17-001452), and this study was conducted in accordance with the ethical principles for medical research involving human subjects as outlined in the Declaration of Helsinki."
+
+## Citation and contact
+
+Zubair, Humza. "Dataset for "Eye Movements Reveal Memory-Related Theta Activity in the Human Brain" (Zenodo 18487389)". https://zenodo.org/records/18487389. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: UCLA Medical Institutional Review Board (IRB #17-001452); written informed consent; Declaration of Helsinki. Quoted from Zubair et al. (2026), PLOS Biology, doi:10.1371/journal.pbio.3003695, Methods: "All participants volunteered for the study and provided written informed consent in accordance with a protocol approved by the UCLA Medical Institutional Review Board (IRB #17-001452), and this study was conducted in accordance with the ethical principles for medical research involving human subjects as outlined in the Declaration of Helsinki.".
+
+## At a glance
+
+- 5 participant(s); task(s): vrspatialmemory (conversion is signal-identical; details in Conversion below).

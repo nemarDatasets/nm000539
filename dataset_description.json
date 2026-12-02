@@ -1,8 +1,8 @@
 {
-  "Name": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"",
+  "Name": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\" (Zenodo 18487389)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "License": "CC-BY-4.0",
   "Authors": [
     "Zubair, Humza"
@@ -15,7 +15,7 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/18487389",
-      "DOI": "doi:10.5281/zenodo.18487389"
+      "DOI": "10.5281/zenodo.18487389"
     }
   ],
   "GeneratedBy": [
