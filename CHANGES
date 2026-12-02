@@ -1,3 +1,8 @@
+1.0.6 2026-12-02
+  - dataset_description.json and README: set Name and H1 to exact upstream Zenodo 18487389 title without non-author-year suffix.
+  - README: removed duplicate Ethics section, added Conversion section, and removed false no-licence boilerplate for this CC-BY-4.0 release.
+  - No recording or data file changed; Version set to 1.0.6 (was 1.0.5).
+
 1.0.5 2026-12-02
   - Enrichment: Name 'Dataset for "Eye Movements Reveal Memory-Related Theta Activity in the Human Brain"' -> author title.
   - Enrichment: SourceDatasets DOI bare.
