@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"",
-  "description": "Mobile intracranial EEG recordings from five participants with an implanted responsive neurostimulation (RNS) System, collected while they walked freely in a real room during a spatial navigation and memory task. The dataset includes OptiTrack motion capture of head position and Pupil Core mobile eye tracking, enabling analysis of how eye movements relate to memory-related theta activity in the medial temporal lobe. Data are converted to BIDS from a Zenodo release accompanying the PLOS Biology article.",
-  "methods_description": "Participants walked in a room (about 5.9 x 5.2 m) with 20 wall-mounted signs and 3-4 invisible circular targets, alternating between visually cued and memory-cued navigation over 2-4 blocks of about 15 min. Head position was tracked with OptiTrack (22 infrared cameras, 120 Hz) and gaze with a Pupil Core headset (about 200 Hz); saccades and fixations were classified with Cluster Fix. iEEG was recorded with the RNS System from two MTL depth leads (up to four bipolar channels, 250 Hz) streamed by near-field telemetry to a backpack-mounted Wand.",
+  "title": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\" (Zenodo 18487389)",
+  "description": "Mobile intracranial EEG recordings from five participants with an implanted responsive neurostimulation (RNS) system, collected while they walked freely in a real room during a spatial navigation and memory task. The dataset includes OptiTrack motion capture of head position and Pupil Core mobile eye tracking, with saccade and fixation classifications. It supports investigation of the relationship between eye movements and memory-related theta activity in the human medial temporal lobe.",
+  "methods_description": "Participants walked in a room of about 5.9 x 5.2 m, alternating between visually cued navigation to wall-mounted signs and memory-cued navigation to hidden targets, in 2-4 blocks of about 15 min. Head position was tracked with OptiTrack (120 Hz) and gaze with a Pupil Core headset (about 200 Hz). Saccades and fixations were classified with Cluster Fix. iEEG was recorded from two medial temporal lobe depth leads with the RNS System (up to four bipolar channels, 250 Hz), streamed via near-field telemetry from a backpack-mounted Wand.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,7 @@
       "term": "eye movements"
     },
     {
-      "term": "Theta Rhythm",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
+      "term": "theta"
     },
     {
       "term": "spatial memory"
@@ -113,5 +111,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f78ba2062c8261ef44d42ded5bff8fbb154599fc01a591217ac3e3baa741a45d"
+  "source_hash": "aee6b8bf1d8ad5ca36e1b017d16097782ae08ca465b5fcbb6e4850b7f19ec581"
 }
