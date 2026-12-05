@@ -2,7 +2,7 @@
   "Name": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "License": "CC-BY-4.0",
   "Authors": [
     "Zubair, Humza"
@@ -10,7 +10,8 @@
   "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.18487389 (Zubair, Humza) and the article: Zubair HN, Stangl M, Topalovic U, Inman C, Seeber M, Hiller S, Rao VR, Halpern CH, Eliashiv D, Fried I, Suthana N (2026). Eye movements reflect memory-related theta activity in the human brain. PLoS Biol 24(3): e3003695. doi:10.1371/journal.pbio.3003695.",
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.18487389",
-    "https://doi.org/10.1371/journal.pbio.3003695"
+    "https://doi.org/10.1371/journal.pbio.3003695",
+    "https://doi.org/10.5281/zenodo.17861159"
   ],
   "SourceDatasets": [
     {

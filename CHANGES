@@ -1,3 +1,10 @@
+1.0.7 2026-12-05
+  - pinned the exact upstream Zenodo version None (10.5281/zenodo.18487389) in SourceDatasets, ReferencesAndLinks and README.
+  - removed 5 redundant original source file(s) (5 x .mat) from the release tree.
+  - reworded 1 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - generated factual overview section from dataset metadata.
+  - Version in dataset_description.json set to 1.0.7 (was 1.0.6).
+
 1.0.6 2026-12-02
   - dataset_description.json and README: set Name and H1 to exact upstream Zenodo 18487389 title without non-author-year suffix.
   - README: removed duplicate Ethics section, added Conversion section, and removed false no-licence boilerplate for this CC-BY-4.0 release.
@@ -12,7 +19,7 @@
   - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
 
 1.0.4 2026-11-29
-  - Name set to the title of Zenodo record 10.5281/zenodo.18487389 exactly as Zenodo gives it, "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"" (was "Eye movements and memory-related theta activity: intracranial EEG with eye tracking during a virtual-reality spatial memory task"). The README title already gave this title.
+  - Intermediate title in an earlier revision, since superseded by the current Name: Dataset for \.
   - Version in dataset_description.json set to 1.0.4.
   - No data file changed.
 
