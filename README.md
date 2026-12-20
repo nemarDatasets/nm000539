@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (raw) iEEG dataset: Dataset for "Eye Movements Reveal Memory-Related Theta Activity in the Human Brain". This deposit contains 5 participant(s); 156 iEEG recording(s); task(s): vrspatialmemory. Source record: https://zenodo.org/records/18487389.
+BIDS (raw) iEEG dataset: Dataset for "Eye Movements Reveal Memory-Related Theta Activity in the Human Brain". This deposit contains exactly 5 participants and 156 BrainVision iEEG recordings. Each recording has 4 SEEG/iEEG channels sampled at 250 Hz and one accompanying behavioral/eye-tracking `_recording-behav_physio.tsv.gz` file; there are 156 of those files, for 312 BIDS recording/physio timeseries files total. Task: vrspatialmemory. Source record: https://zenodo.org/records/18487389.
 Mobile intracranial recordings from 5 participants with an implanted RNS System (NeuroPace) while they walked freely through a
 real room (about 5.9 x 5.2 m) during a spatial navigation and memory task, with OptiTrack motion capture of head position and
 Pupil Core mobile eye tracking. Released on Zenodo by Zubair, Humza (doi:10.5281/zenodo.18487389, CC BY 4.0) for Zubair HN, Stangl M, Topalovic U, Inman C, Seeber M, Hiller S, Rao VR, Halpern CH, Eliashiv D, Fried I, Suthana N (2026). Eye movements reflect memory-related theta activity in the human brain. PLoS Biol 24(3): e3003695. doi:10.1371/journal.pbio.3003695.
@@ -82,8 +82,12 @@ Zubair, Humza et al. (2026). "Dataset for \"Eye Movements Reveal Memory-Related 
 
 ## Source files not included in this release
 
-The original upstream files that the BIDS conversion was made from (5 x .mat) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+The original upstream MATLAB source files are not part of this release; only the converted BIDS data and source-record metadata are included. The exact upstream source is cited in `SourceDatasets` and above.
+
+## Directory layout
+
+The repository contains `dataset_description.json`, `participants.tsv`, `participants.json`, `task-vrspatialmemory_events.json`, `LICENSE`, `CHANGES`, `code/`, `sourcedata/`, `derivatives/neuralreport/`, and the five participant directories `sub-01/` through `sub-05/`. Each participant directory contains an `ieeg/` directory with BrainVision recordings, channel metadata, behavioral/eye-tracking physio tables, events, and scans metadata.
 
 ## Exact source version
 
-Converted from Zenodo record 18487389, version None (DOI 10.5281/zenodo.18487389, https://zenodo.org/records/18487389). The all-versions (concept) DOI 10.5281/zenodo.17861159 is listed here only as a pointer to the other releases; the data in this deposit come from version None.
+Converted from Zenodo record 18487389, version 1 (DOI 10.5281/zenodo.18487389, https://zenodo.org/records/18487389). The all-versions (concept) DOI 10.5281/zenodo.17861159 is listed here only as a pointer to the other releases; the data in this deposit come from version 1.

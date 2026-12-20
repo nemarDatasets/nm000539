@@ -1,4 +1,4 @@
-"""o5c lane B (figshare + zenodo) shared helpers, run inside Voyager Jobs. Builds on b3w3_common / b2zen_common.
+"""Shared conversion helpers for repository sources. Builds on b3w3_common / b2zen_common.
 EDF header + annotation parsing (byte level, no decoding of signal data), verbatim copies with sha256, EDF header scrub
 (patient/recording identification fields + day -> 01) that leaves every data record byte-identical, channels.tsv writer,
 electrodes n/a writer, dataset_description / README helpers, report writer."""
@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from b3w3_common import wtsv, wjson, write_vhdr, sha256_file, add_electrodes_na  # noqa: F401,E402
 
-R = os.environ.get("R", "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005")
+R = os.environ.get("R", "<CAMPAIGN_ROOT>")
 OPEN500 = os.path.join(R, "work", "open500")
 WORKB = os.path.join(R, "work", "o5c_B")
 CH_COLS = ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"]

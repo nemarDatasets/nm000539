@@ -1,6 +1,6 @@
 {
   "cand_id": "src-literature-182",
-  "converter": "harness/cv6_conv_lit182.py (ieeg-nemar-20261005 campaign, convert_20261014 slice 6)",
+  "converter": "code/cv6_conv_lit182.py (conversion slice 6, 2026-10-14)",
   "license_written": "CC-BY-4.0",
   "zenodo_license": "cc-by-4.0",
   "subjects": [

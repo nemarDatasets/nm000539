@@ -17,7 +17,7 @@ from cv6_common import *  # noqa
 CID = sys.argv[1] if len(sys.argv) > 1 else "src-literature-182"
 X = glob.glob(os.path.join(src_dir(CID), "_x", "*.zip.d"))[0]; OUT = fresh_out(CID); REP = rep_dir(CID)
 REC = "18487389"; URL = f"https://zenodo.org/records/{REC}"; DOI = f"10.5281/zenodo.{REC}"
-CONV = "harness/cv6_conv_lit182.py (ieeg-nemar-20261005 campaign, convert_20261014 slice 6)"
+CONV = "code/cv6_conv_lit182.py (conversion slice 6, 2026-10-14)"
 try:
     zr = json.load(urllib.request.urlopen(f"https://zenodo.org/api/records/{REC}", timeout=60))
 except Exception as e:
@@ -141,7 +141,7 @@ and code reproduce the figures; this README describes what the files contain.
   metadata. The release's MATLAB plotting/analysis code stays on Zenodo.
 
 ## Provenance
-Converted by the ieeg-nemar-20261005 campaign (convert_20261014, slice 6) with `code/cv6_conv_lit182.py`.
+Converted with `code/cv6_conv_lit182.py` (conversion slice 6, 2026-10-14).
 """)
 copy_code(CID, ["cv6_conv_lit182.py", "cv6_common.py"])
 bidsignore(OUT, ["sourcedata/", "code/"])

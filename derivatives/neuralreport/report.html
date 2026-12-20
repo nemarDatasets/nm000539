@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>NEMAR neuralreport</title></head>
+<body>
+<h1>Dataset for &quot;Eye Movements Reveal Memory-Related Theta Activity in the Human Brain&quot;</h1>
+<p>This repository contains a validated raw BIDS iEEG dataset with 5 participants, 156 BrainVision recordings, 4 SEEG/iEEG channels per recording, and a 250 Hz sampling frequency.</p>
+<p>The 156 recordings are paired with 156 behavioral/eye-tracking physio tables, yielding 312 recording/physio timeseries files. Total recording duration is approximately 9.13 hours.</p>
+<p>Dataset version: 1.1.0. Source Zenodo record version: 1. License: CC-BY-4.0. This report summarizes repository metadata and does not duplicate recordings or source data.</p>
+<h2>Repository contents</h2>
+<p>The BIDS root contains five anonymized participant directories, a participants table, task events metadata, conversion code, source-record metadata, and the official NEMAR license. Each participant has an <code>ieeg/</code> directory. The BrainVision files preserve the released int16 signal values; the accompanying physio tables contain behavioral and eye-tracking variables aligned to the recording samples, and events tables describe task-phase and condition segments.</p>
+<p>Source files omitted from the public conversion are the upstream MATLAB files from the Zenodo archive. They are not duplicated in this report or in the BIDS data tree. Provenance is represented by the pinned source record URL, DOI, and version in <code>dataset_description.json</code>.</p>
+<p>Ethics metadata identifies the UCLA Medical Institutional Review Board protocol IRB #17-001452, with written informed consent and conduct under the Declaration of Helsinki, as reported by the accompanying article.</p>
+</body>
+</html>

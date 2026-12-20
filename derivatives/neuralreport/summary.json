@@ -1,0 +1,15 @@
+{
+  "dataset_name": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"",
+  "dataset_version": "1.1.0",
+  "subjects": 5,
+  "ieeg_recordings": 156,
+  "physio_files": 156,
+  "recording_physio_timeseries_files": 312,
+  "sampling_frequency_hz": 250,
+  "channels_per_recording": 4,
+  "total_duration_hours": 9.13,
+  "license": "CC-BY-4.0",
+  "source_dataset_version": "1",
+  "status": "validated",
+  "note": "Summary of the repository contents; no recordings or source data are duplicated here."
+}
