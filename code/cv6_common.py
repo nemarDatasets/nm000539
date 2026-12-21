@@ -1,5 +1,5 @@
-"""Shared helpers for conversion slice 6. Re-exports o5c_B_common helpers.
-The conversion layout is <CAMPAIGN_ROOT>/work/<cid>/bids and reports."""
+"""Shared helpers for this dataset conversion. Re-exports o5c_B_common helpers.
+The conversion layout is <DATASET_WORK_ROOT>/work/<cid>/bids and reports."""
 import json, os, shutil, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -10,7 +10,7 @@ from o5c_B_common import (wtsv, wjson, wjson_any, sha256_file, add_electrodes_na
 from b3w3_common import write_vhdr, scrub_mat_header  # noqa: F401
 wjson = wjson_any  # numpy-safe JSON writer for every sidecar
 
-R = os.environ.get("R", "<CAMPAIGN_ROOT>")
+R = os.environ.get("R", "<DATASET_WORK_ROOT>")
 OPEN500 = os.path.join(R, "work", "open500")
 
 

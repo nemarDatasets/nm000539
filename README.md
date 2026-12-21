@@ -44,11 +44,10 @@ here and not in channels.tsv. HPP hippocampus, Sub subiculum, ERC entorhinal, PR
   phase, trial, target, space-bar, gaze x/y from the eye tracker, wall-sign distances) and the per-channel `badSignalBetweenMarks` masks.
 - events.tsv: starts of task-phase segments (`task_phase_<n>`) with trial number, plus every contiguous segment of each of
   the release's 76 named condition masks (`trial_type` = condition name, e.g. `isMovement`, with its duration).
-- `sourcedata/`: the release MAT files (content unchanged; MAT text-header save date set to day 01) and the Zenodo record
-  metadata. The release's MATLAB plotting/analysis code stays on Zenodo.
+- `sourcedata/`: the Zenodo record metadata only. The upstream MAT files and MATLAB plotting/analysis code stay on Zenodo.
 
 ## Provenance
-Converted by the ieeg-nemar-20261005 campaign (convert_20261014, slice 6) with `code/cv6_conv_lit182.py`.
+Converted using `code/cv6_conv_lit182.py`.
 
 ## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
 
@@ -69,7 +68,7 @@ Zubair, Humza et al. (2026). "Dataset for \"Eye Movements Reveal Memory-Related 
 
 ## Conversion
 
-- Converted from Zenodo record 18487389 (`sourcedata/`, 5 per-subject MATLAB structs `data_preprocessed_subj1..5.mat`) using `code/cv6_conv_lit182.py`: 156 BrainVision iEEG runs (4 SEEG channels, 250 Hz, int16 ADC counts unchanged) paired with 156 `_recording-behav_physio.tsv.gz` behavioral/eye-tracking tables and `_events.tsv` task-phase/condition tables.
+- Converted from the upstream Zenodo record 18487389 MATLAB structs `data_preprocessed_subj1..5.mat` using `code/cv6_conv_lit182.py`: the source MATLAB files are hosted on Zenodo and are not duplicated in `sourcedata/`, which contains `zenodo_18487389.json`. The conversion produced 156 BrainVision iEEG runs (4 SEEG channels, 250 Hz, int16 ADC counts unchanged) paired with 156 `_recording-behav_physio.tsv.gz` behavioral/eye-tracking tables and `_events.tsv` task-phase/condition tables.
 
 ## Licence and ethics status (2026-12-02)
 
@@ -86,7 +85,7 @@ The original upstream MATLAB source files are not part of this release; only the
 
 ## Directory layout
 
-The repository contains `dataset_description.json`, `participants.tsv`, `participants.json`, `task-vrspatialmemory_events.json`, `LICENSE`, `CHANGES`, `code/`, `sourcedata/`, `derivatives/neuralreport/`, and the five participant directories `sub-01/` through `sub-05/`. Each participant directory contains an `ieeg/` directory with BrainVision recordings, channel metadata, behavioral/eye-tracking physio tables, events, and scans metadata.
+The repository contains `dataset_description.json`, `participants.tsv`, `participants.json`, `task-vrspatialmemory_events.json`, `LICENSE`, `CHANGES`, and the five participant directories `sub-01/` through `sub-05/`. The `code/` directory contains `PATHS.md`, `README.md`, `b3w3_common.py`, `conversion_report.json`, `cv6_common.py`, `cv6_conv_lit182.py`, and `o5c_B_common.py`. The `sourcedata/` directory contains `zenodo_18487389.json`. The `derivatives/neuralreport/` directory contains `README.md`, `dataset_description.json`, `report.html`, and `summary.json`. Each participant directory contains an `ieeg/` directory with BrainVision recordings, channel metadata, behavioral/eye-tracking physio tables, events, and scans metadata.
 
 ## Exact source version
 

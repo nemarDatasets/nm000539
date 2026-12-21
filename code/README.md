@@ -4,7 +4,7 @@
 
 Conversion scripts: `code/cv6_conv_lit182.py`.
 
-The conversion helpers are included as the reproducible code used to create this BIDS tree. They use relative paths or the `<CAMPAIGN_ROOT>` placeholder and can be configured through the `R` environment variable.
+The conversion helpers are included as the reproducible code used to create this BIDS tree. They use relative paths or the `<DATASET_WORK_ROOT>` placeholder and can be configured through the `R` environment variable.
 
 | file | origin | sha256 | why |
 |---|---|---|---|

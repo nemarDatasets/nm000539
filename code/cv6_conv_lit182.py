@@ -1,4 +1,4 @@
-"""convert_20261014 slice 6: src-literature-182 (Zenodo 18487389, 'Dataset for "Eye Movements Reveal Memory-Related Theta Activity
+"""Dataset-local conversion from Zenodo 18487389 ('Dataset for "Eye Movements Reveal Memory-Related Theta Activity
 in the Human Brain"', CC-BY-4.0) -> iEEG-BIDS.
 Release: 'Data and Analysis Codes.zip' with data_preprocessed_subj{1..5}.mat: data.taskBlock(k).LFP_portion(m) with
 rawSignal int16 [4 x n] at samplingRate 250 Hz (channels unlabelled; integer range -512..511), markIdsInLFPdata [a b] (the
@@ -6,18 +6,18 @@ task segment inside the portion), per-LFP-sample behavioural/eye variables for s
 task phase, trial, target, pupil x/y, ...), per-channel badSignalBetweenMarks masks and 76 named condition masks.
 Here: one run per LFP portion (run order = block, portion; both kept in scans.tsv), BrainVision INT_16 copy of rawSignal
 (resolution 1, units not stated -> n/a), the per-sample variables and masks as a physio TSV (recording-behav, StartTime =
-(a-1)/250 s), events at task-phase changes. Original MAT files copied to sourcedata (text-header date day -> 01).
-Usage: python cv6_conv_lit182.py src-literature-182"""
+(a-1)/250 s), and events at task-phase changes. The upstream MAT files are read from the Zenodo release and are not duplicated in this BIDS tree.
+Usage: python cv6_conv_lit182.py [dataset_work_id]"""
 import glob, gzip, json, os, re, sys, urllib.request
 import numpy as np
 import scipy.io as sio
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cv6_common import *  # noqa
 
-CID = sys.argv[1] if len(sys.argv) > 1 else "src-literature-182"
+CID = sys.argv[1] if len(sys.argv) > 1 else "nm000539"
 X = glob.glob(os.path.join(src_dir(CID), "_x", "*.zip.d"))[0]; OUT = fresh_out(CID); REP = rep_dir(CID)
 REC = "18487389"; URL = f"https://zenodo.org/records/{REC}"; DOI = f"10.5281/zenodo.{REC}"
-CONV = "code/cv6_conv_lit182.py (conversion slice 6, 2026-10-14)"
+CONV = "code/cv6_conv_lit182.py"
 try:
     zr = json.load(urllib.request.urlopen(f"https://zenodo.org/api/records/{REC}", timeout=60))
 except Exception as e:
@@ -98,7 +98,7 @@ for f in sorted(glob.glob(os.path.join(X, "data_preprocessed_subj*.mat"))):
             wtsv(os.path.join(Dd, f"{ent}_events.tsv"), ["onset", "duration", "sample", "trial_type", "trial_number"], ev)
             wjson(os.path.join(Dd, f"{ent}_ieeg.json"), ieeg_sidecar(
                 "vrspatialmemory", fs, sig.shape[1] / fs, ["SEEG"] * 4, "n/a", "n/a (not stated in the release)", manufacturer="n/a",
-                TaskDescription="Virtual-reality spatial navigation/memory task with eye tracking (release variables: target search, wall signs, task phases 1-3); see the associated article.",
+                TaskDescription="Real-world spatial navigation/memory task with eye tracking (release variables: target search, wall signs, task phases 1-3); see the associated article.",
                 Instructions="n/a", InstitutionName="n/a", SoftwareFilters="n/a", HardwareFilters="n/a",
                 ElectricalStimulation=False, RecordingType="continuous", iEEGPlacementScheme="n/a (channels unlabelled in the release)"))
             scans.append([f"ieeg/{ent}_ieeg.vhdr", bi + 1, pi + 1])
@@ -106,9 +106,6 @@ for f in sorted(glob.glob(os.path.join(X, "data_preprocessed_subj*.mat"))):
             print(ent, sig.shape, "marks", a, bb, "cond", len(cond_names), "ev", len(ev), flush=True)
     wtsv(os.path.join(OUT, f"sub-{sub}", f"sub-{sub}_scans.tsv"), ["filename", "task_block", "lfp_portion"], scans)
     wjson(os.path.join(OUT, f"sub-{sub}", f"sub-{sub}_scans.json"), {"task_block": {"Description": "index k of data.taskBlock(k) in the release"}, "lfp_portion": {"Description": "index m of taskBlock(k).LFP_portion(m)"}})
-    # sourcedata original with MAT header date day -> 01
-    b0 = open(f, "rb").read(); nb, _ = scrub_mat_header(b0)
-    dst = os.path.join(OUT, "sourcedata", os.path.basename(f)); os.makedirs(os.path.dirname(dst), exist_ok=True); open(dst, "wb").write(nb)
     srec["hours"] = sum(r["n"] for r in srec["runs"]) / 250 / 3600
     pub["subjects"].append(srec); part.append([f"sub-{sub}", "n/a", "n/a"])
 add_electrodes_na(OUT, "No electrode coordinates or labels are released. x, y, z = n/a.", types=("SEEG",))
@@ -120,10 +117,10 @@ hours = sum(s["hours"] for s in pub["subjects"])
 wjson(os.path.join(OUT, "dataset_description.json"), dataset_description(
     title, authors, LIC, URL, [f"https://doi.org/{DOI}"], f"Cite the Zenodo record doi:{DOI} ({', '.join(authors)}) and the associated article.",
     [{"Name": "cv6_conv_lit182.py", "Description": "rawSignal int16 per LFP portion -> BrainVision INT_16; behavioural/eye/mask variables -> physio TSV; events at task-phase changes. Code in code/."}],
-    doi=DOI, keywords=["iEEG", "eye movements", "theta", "spatial memory", "virtual reality"]))
+    doi=DOI, keywords=["iEEG", "eye movements", "theta", "spatial memory", "real-world navigation"]))
 open(os.path.join(OUT, "README"), "w").write(f"""# {title} (Zenodo {REC})
 
-Intracranial recordings from {len(part)} participants during a virtual-reality spatial memory task with eye tracking,
+Intracranial recordings from {len(part)} participants during a real-world spatial memory task with eye tracking,
 released on Zenodo by {', '.join(authors)} (doi:{DOI}, CC BY 4.0). The record's README only says that the MATLAB files
 and code reproduce the figures; this README describes what the files contain.
 
@@ -137,11 +134,10 @@ and code reproduce the figures; this README describes what the files contain.
   space-bar, pupil x/y, wall-sign distances) and the per-channel `badSignalBetweenMarks` masks.
 - events.tsv: starts of task-phase segments (`task_phase_<n>`) with trial number, plus every contiguous segment of each of
   the release's 76 named condition masks (`trial_type` = condition name, e.g. `isMovement`, with its duration).
-- `sourcedata/`: the release MAT files (content unchanged; MAT text-header save date set to day 01) and the Zenodo record
-  metadata. The release's MATLAB plotting/analysis code stays on Zenodo.
+- `sourcedata/`: the Zenodo record metadata. The upstream MAT files and MATLAB plotting/analysis code stay on Zenodo.
 
 ## Provenance
-Converted with `code/cv6_conv_lit182.py` (conversion slice 6, 2026-10-14).
+Converted using `code/cv6_conv_lit182.py`.
 """)
 copy_code(CID, ["cv6_conv_lit182.py", "cv6_common.py"])
 bidsignore(OUT, ["sourcedata/", "code/"])
