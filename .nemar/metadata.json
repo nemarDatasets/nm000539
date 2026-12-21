@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for \"Eye Movements Reveal Memory-Related Theta Activity in the Human Brain\"",
-  "description": "Mobile intracranial EEG recordings from five participants with an implanted responsive neurostimulation (RNS) system, collected while they walked freely in a real room during a spatial navigation and memory task. The dataset includes OptiTrack motion capture of head position and Pupil Core mobile eye tracking, enabling analysis of the relationship between eye movements and memory-related theta activity in the medial temporal lobe. It is a BIDS conversion of the Zenodo release accompanying the PLOS Biology article.",
-  "methods_description": "Participants with RNS depth leads in the medial temporal lobe walked in a room (about 5.9 x 5.2 m) and alternated between visually cued and memory-cued navigation to wall-mounted signs and hidden targets, in 2-4 blocks of about 15 min. Head position was tracked with OptiTrack (22 infrared cameras, 120 Hz) and gaze with Pupil Core (about 200 Hz). iEEG was recorded from up to four bipolar channels at 250 Hz via RNS near-field telemetry.",
+  "description": "Mobile intracranial EEG recordings from five participants with an implanted responsive neurostimulation (RNS) system, collected while they walked freely through a real room during a spatial navigation and memory task. The dataset includes OptiTrack motion-capture head position and Pupil Core mobile eye tracking, with per-sample behavioral and gaze variables and task-phase events. It supports investigation of how eye movements relate to memory-related theta activity in medial temporal lobe regions.",
+  "methods_description": "Participants walked in a room of about 5.9 x 5.2 m with twenty wall-mounted signs and three or four invisible circular targets, alternating between visually-cued and memory-cued navigation across 2-4 blocks of about 15 min. Head position was tracked with OptiTrack (22 infrared cameras, 120 Hz), and gaze with Pupil Core (about 200 Hz). iEEG was recorded from two medial temporal lobe depth leads (4 contacts each) with the RNS System, as up to four bipolar channels at 250 Hz streamed by telemetry from a backpack-mounted Wand.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
     },
     {
-      "term": "Spatial Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D065852"
+      "term": "spatial memory"
     },
     {
       "term": "real-world navigation"
@@ -113,6 +111,7 @@
   "formats": [
     ".eeg",
     ".gz",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -121,5 +120,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "416c63d0dcb5f50e69d94710a7e1e124f9284b566e4627e4852d11538171909e"
+  "source_hash": "d704a6c4512bf9d83b50b0b8d7e12c190ee9ddecb3d7ed9fba949a83fe3b60cb"
 }
