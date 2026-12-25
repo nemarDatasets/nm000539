@@ -1,5 +1,7 @@
 # Dataset for "Eye Movements Reveal Memory-Related Theta Activity in the Human Brain"
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 BIDS (raw) iEEG dataset: Dataset for "Eye Movements Reveal Memory-Related Theta Activity in the Human Brain". This deposit contains exactly 5 participants and 156 BrainVision iEEG recordings. Each recording has 4 SEEG/iEEG channels sampled at 250 Hz and one accompanying behavioral/eye-tracking `_recording-behav_physio.tsv.gz` file; there are 156 of those files, for 312 BIDS recording/physio timeseries files total. Task: vrspatialmemory. Source record: https://zenodo.org/records/18487389.
