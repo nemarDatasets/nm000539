@@ -1,1 +1,20 @@
-/annex/objects/SHA256E-s533--c91f2320ef22c524f2ff730c0b17160c2e592d6703ca7e0b580161ed67fb695f.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; harness/cv6_conv_lit182.py (ieeg-nemar-20261005 campaign, convert_20261014 slice 6); int16 copy of rawSignal (block 8, portion 5)
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-03_task-vrspatialmemory_run-36_ieeg.eeg
+MarkerFile=sub-03_task-vrspatialmemory_run-36_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=4
+SamplingInterval=4000.0
+
+[Binary Infos]
+BinaryFormat=INT_16
+
+[Channel Infos]
+Ch1=ch1,,1.0,n/a
+Ch2=ch2,,1.0,n/a
+Ch3=ch3,,1.0,n/a
+Ch4=ch4,,1.0,n/a
